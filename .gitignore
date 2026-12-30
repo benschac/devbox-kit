@@ -1,0 +1,13 @@
+node_modules/
+.alchemy/
+.env
+.env.*
+*.pem
+*.key
+*.pub
+.ssh/
+.DS_Store
+/projects/
+/.config/
+/config.json
+**/devbox/projects/

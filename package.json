@@ -1,0 +1,19 @@
+{
+  "name": "devbox-kit",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "bash test.sh",
+    "projects": "bash devbox.sh list",
+    "add-project": "bash devbox.sh add",
+    "checkout": "bash devbox.sh checkout",
+    "plan": "alchemy plan --stage devbox",
+    "deploy": "alchemy deploy --stage devbox"
+  },
+  "dependencies": {
+    "@effect/platform-bun": "4.2.1",
+    "@effect/platform-node": "4.2.1",
+    "alchemy": "2.0.0-beta.88",
+    "effect": "4.2.1"
+  }
+}
